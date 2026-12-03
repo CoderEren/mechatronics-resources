@@ -18,6 +18,7 @@ Search on YouTube or Google "Learn electronics".
 # Robotics
 There are 4 main categories of robotics: Drones, Autonomous Vehicles, Pick & Place Robots, Humanoid Assisstive Robots.  
 Each of these categories needs specialisation in a particular domain (such as Computer Vision, Artificial Intelligence, Machine Learning, Robot mechanics and control). 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — English and Chinese guide to robotics hardware, perception, software and learning resources.
 
 # Automation
 There are 2 types of automation: Hard Automation and Soft Automation.  
